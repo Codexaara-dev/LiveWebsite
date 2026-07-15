@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Codexaara Pvt. Ltd. — Premium Software, Apps, AI & Cloud</title>
+<meta name="description" content="Codexaara Pvt. Ltd. builds premium websites, mobile apps, AI systems, cloud platforms and restaurant management software. Paid online internships for students." />
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Header / Nav -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">
+      <img src="assets/logo.png" alt="Codexaara icon" class="logo-mark" />
+      <img src="assets/logo-wordmark.png" alt="Codexaara" class="logo-word" />
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#stack">Technologies</a>
+      <a href="#projects">Projects</a>
+      <a href="#internships">Internships</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- ================= PARALLAX SVG SCROLL SCENE ================= -->
+<section class="parallax-wrapper" id="home">
+  <div class="parallax-stage" aria-hidden="true">
+    <svg class="parallax-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="skyGrad" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stop-color="#050b1e"/>
+          <stop offset=".55" stop-color="#0a1a44"/>
+          <stop offset="1" stop-color="#0b2568"/>
+        </linearGradient>
+        <radialGradient id="sunGrad" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#00d4ff" stop-opacity=".9"/>
+          <stop offset=".6" stop-color="#1E90FF" stop-opacity=".35"/>
+          <stop offset="1" stop-color="#1E90FF" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="ridge1" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stop-color="#0f2668"/>
+          <stop offset="1" stop-color="#050b1e"/>
+        </linearGradient>
+        <linearGradient id="ridge2" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stop-color="#1E90FF" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#050b1e"/>
+        </linearGradient>
+        <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M60 0H0V60" fill="none" stroke="#1E90FF" stroke-opacity=".18" stroke-width="1"/>
+        </pattern>
+      </defs>
+
+      <!-- Sky -->
+      <rect id="pSky" width="1440" height="900" fill="url(#skyGrad)"/>
+
+      <!-- Stars -->
+      <g id="pStars" fill="#ffffff">
+        <circle cx="120" cy="120" r="1.3" opacity=".7"/>
+        <circle cx="260" cy="80" r="1" opacity=".5"/>
+        <circle cx="420" cy="180" r="1.6" opacity=".9"/>
+        <circle cx="620" cy="60" r="1" opacity=".6"/>
+        <circle cx="880" cy="140" r="1.4" opacity=".8"/>
+        <circle cx="1080" cy="90" r="1" opacity=".5"/>
+        <circle cx="1260" cy="200" r="1.6" opacity=".9"/>
+        <circle cx="200" cy="260" r="1" opacity=".5"/>
+        <circle cx="720" cy="220" r="1.2" opacity=".7"/>
+        <circle cx="1200" cy="300" r="1" opacity=".5"/>
+        <circle cx="360" cy="360" r="1.3" opacity=".7"/>
+        <circle cx="980" cy="320" r="1" opacity=".6"/>
+      </g>
+
+      <!-- Sun / glow -->
+      <circle id="pSun" cx="720" cy="520" r="360" fill="url(#sunGrad)"/>
+
+      <!-- Grid floor -->
+      <rect id="pGrid" x="-200" y="620" width="1840" height="400" fill="url(#grid)" opacity=".6"/>
+
+      <!-- Back ridge -->
+      <path id="pRidgeBack" d="M0,560 C180,470 340,600 560,510 C780,420 960,570 1180,490 C1320,440 1400,510 1440,490 L1440,900 L0,900 Z" fill="url(#ridge2)"/>
+
+      <!-- Front ridge -->
+      <path id="pRidgeFront" d="M0,700 C160,620 320,760 520,680 C720,600 900,750 1120,660 C1280,600 1360,700 1440,680 L1440,900 L0,900 Z" fill="url(#ridge1)"/>
+
+      <!-- Floating code snippets -->
+      <g id="pCode1" font-family="JetBrains Mono, monospace" font-size="14" fill="#3aa5ff" opacity=".85">
+        <text x="90" y="380">function build() {</text>
+        <text x="110" y="400">  return craft</text>
+        <text x="110" y="420">    .design()</text>
+        <text x="110" y="440">    .engineer()</text>
+        <text x="110" y="460">    .ship();</text>
+        <text x="90" y="480">}</text>
+      </g>
+      <g id="pCode2" font-family="JetBrains Mono, monospace" font-size="14" fill="#00d4ff" opacity=".75">
+        <text x="1100" y="300">&lt;Codexaara</text>
+        <text x="1120" y="320">  scale="global"</text>
+        <text x="1120" y="340">  quality="premium"</text>
+        <text x="1120" y="360">  ai={true}</text>
+        <text x="1100" y="380">/&gt;</text>
+      </g>
+
+      <!-- Hero title inside SVG -->
+      <g id="pTitle" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans, sans-serif">
+        <text x="720" y="380" font-size="72" font-weight="800" letter-spacing="-2">
+          Building premium software.
+        </text>
+        <text x="720" y="430" font-size="22" fill="#a9b7d6" font-weight="500">
+          Websites · Mobile Apps · AI · Cloud · Restaurant Tech
+        </text>
+      </g>
+
+      <!-- Logo layer -->
+      <g id="pLogo" opacity="0">
+        <image href="assets/logo-wordmark.png" x="420" y="360" width="600" preserveAspectRatio="xMidYMid meet"/>
+      </g>
+
+      <!-- Scroll cue -->
+      <g id="pScrollCue" text-anchor="middle" fill="#7bc4ff" font-family="Plus Jakarta Sans, sans-serif" font-size="12" letter-spacing="4">
+        <text x="720" y="820">SCROLL</text>
+        <path d="M712 830 L720 848 L728 830 Z" fill="#7bc4ff"/>
+      </g>
+    </svg>
+  </div>
+  <!-- Tall spacer drives the scroll -->
+  <div class="parallax-scroll"></div>
+</section>
+
+<!-- Hero content (real page) -->
+<section class="hero" id="hero-content">
+  <div class="container hero-inner">
+    <div class="hero-copy reveal">
+      <span class="eyebrow"><i class="fa-solid fa-bolt"></i> Codexaara Pvt. Ltd.</span>
+      <h1>Engineered for the <span class="grad">digital-first world.</span></h1>
+      <p class="lead">We design and develop websites, mobile apps, AI systems, cloud platforms and restaurant management products for startups, enterprises, business owners and students.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-primary">Start a Project <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#projects" class="btn btn-ghost">View Projects</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num" data-count="120">0</div><span>+</span><p>Projects Delivered</p></div>
+        <div class="stat"><div class="num" data-count="40">0</div><span>+</span><p>Business Clients</p></div>
+        <div class="stat"><div class="num" data-count="5000">0</div><span>+</span><p>Students Trained</p></div>
+        <div class="stat"><div class="num" data-count="15">0</div><span>+</span><p>Tech Domains</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about">
+  <div class="container two-col">
+    <div class="reveal">
+      <span class="eyebrow">About Codexaara</span>
+      <h2>A <span class="grad">product-first</span> engineering company with a clear mission and vision.</h2>
+      <p class="lead">Codexaara Pvt. Ltd. is a full-stack technology company delivering websites, apps, AI systems, cloud platforms, enterprise software and practical technology education with premium execution quality.</p>
+      <ul class="bullets">
+        <li><i class="fa-solid fa-check-circle"></i> Premium engineering craft with business-focused strategy.</li>
+        <li><i class="fa-solid fa-check-circle"></i> AI-native workflows, cloud-ready architecture and responsive UI.</li>
+        <li><i class="fa-solid fa-check-circle"></i> Dedicated paid online internships for newly passed students.</li>
+      </ul>
+    </div>
+    <div class="mv">
+      <div class="mv-card reveal">
+        <div class="mv-icon"><i class="fa-solid fa-bullseye"></i></div>
+        <h3>Our Mission</h3>
+        <p>To help businesses and students grow with reliable, modern, scalable and beautifully designed digital solutions.</p>
+      </div>
+      <div class="mv-card reveal">
+        <div class="mv-icon"><i class="fa-solid fa-eye"></i></div>
+        <h3>Our Vision</h3>
+        <p>To become a trusted global technology partner known for innovation, education and enterprise-grade product delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="section alt" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Services engineered for <span class="grad">real outcomes.</span></h2>
+      <p class="lead">From idea to launch, Codexaara delivers clean, scalable and conversion-focused digital products.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><div class="card-icon"><i class="fa-solid fa-code"></i></div><h3>Web Development</h3><p>Fast, SEO-ready corporate websites, SaaS dashboards, portals and business platforms.</p></div>
+      <div class="card reveal"><div class="card-icon"><i class="fa-solid fa-mobile-screen"></i></div><h3>Mobile Apps</h3><p>User-friendly Android and iOS apps for startups, enterprises and local businesses.</p></div>
+      <div class="card reveal"><div class="card-icon"><i class="fa-solid fa-robot"></i></div><h3>AI & Machine Learning</h3><p>AI chatbots, automation, predictive systems, recommendation engines and smart assistants.</p></div>
+      <div class="card reveal"><div class="card-icon"><i class="fa-solid fa-cloud"></i></div><h3>Cloud & DevOps</h3><p>Secure AWS deployments, Docker workflows, CI/CD pipelines and scalable infrastructure.</p></div>
+      <div class="card reveal"><div class="card-icon"><i class="fa-solid fa-pen-ruler"></i></div><h3>UI / UX Design</h3><p>Premium visual systems, prototypes and interfaces built for trust and conversion.</p></div>
+      <div class="card reveal"><div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div><h3>Online Internships</h3><p>Paid, mentor-led practical internships for newly passed students and fresh graduates.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Tech Bubbles -->
+<section class="section" id="stack">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Stack</span>
+      <h2>Technologies we <span class="grad">master.</span></h2>
+      <p class="lead">Move your finger or mouse through the bubbles — a modern toolkit spanning frontend, backend, cloud, data and AI.</p>
+    </div>
+    <div class="bubbles reveal" id="bubbles">
+      <!-- Bubbles injected by JS -->
+    </div>
+    <p class="bubble-hint"><i class="fa-solid fa-hand-pointer"></i> Move your finger or mouse through the bubbles</p>
+  </div>
+</section>
+
+<!-- Projects -->
+<section class="section alt" id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Projects</span>
+      <h2>Codexaara <span class="grad">product overview.</span></h2>
+      <p class="lead">Company products and solution types we build for real-world business growth.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><span class="tag">Enterprise SaaS</span><h3>Codexaara Cloud Suite</h3><p>Multi-tenant workflow automation, CRM, analytics and operations platform for modern teams.</p></div>
+      <div class="card reveal"><span class="tag">Restaurant Tech</span><h3>Restro Cafe Management</h3><p>Table orders, billing, kitchen display, inventory, staff roles and sales reports for restaurants and cafes.</p></div>
+      <div class="card reveal"><span class="tag">AI Platform</span><h3>AaraAI Copilot</h3><p>Business AI assistant for customer support, lead generation, internal knowledge search and process automation.</p></div>
+      <div class="card reveal"><span class="tag">Education</span><h3>Codexaara Learn</h3><p>Online learning and internship ecosystem helping students build real projects with professional guidance.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Internships -->
+<section class="section internships-bg" id="internships">
+  <div class="container two-col">
+    <div class="reveal">
+      <span class="eyebrow">Paid Online Internships</span>
+      <h2>Career-ready internships for <span class="grad">newly passed students.</span></h2>
+      <p class="lead">Codexaara offers paid online internship programs designed for fresh graduates and newly passed students who want practical company-level project experience.</p>
+      <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem">Apply for Internship <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="intern-list">
+      <div class="intern-item reveal"><div class="card-icon"><i class="fa-solid fa-briefcase"></i></div><div><strong>Live project tasks</strong><span>Work on real website, app, AI and cloud assignments.</span></div></div>
+      <div class="intern-item reveal"><div class="card-icon"><i class="fa-solid fa-user-tie"></i></div><div><strong>Mentor guidance</strong><span>Learn directly from developers with weekly reviews.</span></div></div>
+      <div class="intern-item reveal"><div class="card-icon"><i class="fa-solid fa-certificate"></i></div><div><strong>Completion certificate</strong><span>Build a portfolio and earn proof of practical experience.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section alt" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Let's build</span>
+      <h2>Ready to ship something <span class="grad">extraordinary?</span></h2>
+      <p class="lead">Tell us about your project or internship enquiry — we reply within one business day.</p>
+    </div>
+    <div class="contact-grid">
+      <form class="form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" maxlength="100" required />
+            <div class="err" data-for="name"></div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" maxlength="255" required />
+            <div class="err" data-for="email"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="tel" maxlength="20" />
+          </div>
+          <div class="field">
+            <label for="topic">I'm interested in</label>
+            <select id="topic" name="topic">
+              <option value="project">A new project (web / app / AI / cloud)</option>
+              <option value="internship">Paid online internship</option>
+              <option value="restaurant">Restaurant management software</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Tell us more</label>
+          <textarea id="message" name="message" rows="5" maxlength="1000" required></textarea>
+          <div class="err" data-for="message"></div>
+        </div>
+        <div id="formStatus" class="form-status"></div>
+        <button type="submit" class="btn btn-primary">Send message <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+
+      <div class="contact-side reveal">
+        <a class="contact-card" href="mailto:codexaara.staff@gmail.com">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div><span>Email</span><strong>codexaara.staff@gmail.com</strong></div>
+        </a>
+        <a class="contact-card" href="tel:+919898707566">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div><span>Phone</span><strong>+91 98987 07566</strong></div>
+        </a>
+        <div class="contact-card static">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div><span>Head Office</span><strong>India — Remote-first team</strong></div>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#home" class="logo">
+      <img src="assets/logo.png" alt="Codexaara icon" class="logo-mark" />
+      <img src="assets/logo-wordmark.png" alt="Codexaara" class="logo-word" />
+    </a>
+    <p>© <span id="year"></span> Codexaara Pvt. Ltd. — Building premium software for the digital-first world.</p>
+  </div>
+</footer>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+<!-- GSAP (used for parallax scroll) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
